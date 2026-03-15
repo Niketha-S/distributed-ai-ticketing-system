@@ -1,12 +1,12 @@
-# 🧠 AI-First Customer Support Ticketing System
+# AI-First Customer Support Ticketing System
 
-An intelligent, microservices-based customer support platform that uses TF-IDF similarity matching to automatically resolve tickets. When a customer submits an issue, the AI service searches its memory of previously resolved tickets and — if it finds a confident match — resolves the ticket instantly without human intervention. Over time, the system learns from every human resolution, growing smarter with each interaction.
+An intelligent, microservices-based customer support platform that uses TF-IDF similarity matching to automatically resolve tickets. When a customer submits an issue, the AI service searches its memory of previously resolved tickets and, if it finds a confident match - resolves the ticket instantly without human intervention. Over time, the system learns from every human resolution, growing smarter with each interaction.
 
 > Built for the **Nokia Hackathon**
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 - **AI Auto-Resolution** - Incoming tickets are matched against a memory bank of past resolutions using TF-IDF + cosine similarity. High-confidence matches are resolved automatically.
 - **Continuous Learning** - Every time a human agent resolves a ticket, the resolution is fed back into the AI memory, improving future predictions.
@@ -17,7 +17,7 @@ An intelligent, microservices-based customer support platform that uses TF-IDF s
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 The system is composed of four independently deployable microservices:
 
@@ -44,7 +44,7 @@ User submits ticket → Backend creates ticket → Backend queries AI Service
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -111,7 +111,7 @@ docker run -p 8080:8080 ticket-backend
 
 ---
 
-## 🔑 Default Credentials
+## Default Credentials
 
 | Role | Username | Password |
 |---|---|---|
@@ -120,7 +120,7 @@ docker run -p 8080:8080 ticket-backend
 
 ---
 
-## 📡 API Reference
+## API Reference
 
 ### Ticket Service (`localhost:8080`)
 
@@ -151,7 +151,7 @@ docker run -p 8080:8080 ticket-backend
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 AI-Ticket-Hackathon/
@@ -194,7 +194,7 @@ AI-Ticket-Hackathon/
 
 ---
 
-## 🤖 How the AI Works
+## How the AI Works
 
 1. **Memory Bank** — Past resolutions are stored in `memory.csv` as `(issue_text, auto_reply)` pairs.
 2. **TF-IDF Vectorization** — All stored issues are vectorized using TF-IDF with bigrams (`ngram_range=(1,2)`).
@@ -204,7 +204,7 @@ AI-Ticket-Hackathon/
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Frontend:** React 18, Tailwind CSS, Chart.js, Recharts, Axios, SheetJS (xlsx export)
 
@@ -216,6 +216,6 @@ AI-Ticket-Hackathon/
 
 ---
 
-## 📄 License
+## License
 
 This project was built as a hackathon submission. Feel free to fork and extend it.

@@ -2,7 +2,6 @@
 
 An intelligent, microservices-based customer support platform that uses TF-IDF similarity matching to automatically resolve tickets. When a customer submits an issue, the AI service searches its memory of previously resolved tickets and, if it finds a confident match - resolves the ticket instantly without human intervention. Over time, the system learns from every human resolution, growing smarter with each interaction.
 
-> Built for the **Nokia Hackathon**
 
 ---
 
@@ -214,8 +213,3 @@ AI-Ticket-Hackathon/
 
 **Infrastructure:** Docker, Maven, npm
 
----
-
-## License
-
-This project was built as a hackathon submission. Feel free to fork and extend it.
